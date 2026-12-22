@@ -1,0 +1,27 @@
+# MEDIAN 2014 (3rd MEDIAN), held with DATE 2014
+# source:  (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@keynote Designing Efficient and Reliable Multicore Processors for Networking, Servers, and Beyond | Shubu Mukherjee {Shubu Mukherjee Dblpgexjjc}
+@session New Challenges at the System Level | 
+Multi-Core Emulation for Dependable and Adaptive Systems Prototyping | Cristiana Bolchini {Cristiana Bolchini Dblpbxcristianabolchini}; Matteo Carminati {Matteo Carminati Dblpbbfxhbgi}
+Fault-tolerant Routing Approach for 3D Stacked Meshes | Masoumeh Ebrahimi {Masoumeh Ebrahimi Dblphexhdff}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}; Juha Plosila {Juha Plosila Dblpdhxfidb}
+@session Reliability Threads in New Technologies | 
+@invited Steep Slope Devices: Opportunities and Challenges for Processor Design | Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}
+BTI reliability from Planar to FinFET nodes: Will the next node be more or less reliable? | Halil Kukner {Halil Kukner Dblpgfxhdfg}; Pieter Weckx {Pieter Weckx Dblpbcdxicae}; Praveen Raghavan {Praveen Raghavan Dblpgbxefdc}; Ben Kaczer {Ben Kaczer Dblpdjxbfj}; Doyoung Jang {Doyoung Jang Dblpbefxjcde}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Liesbet Van der Perre {Liesbet Van der Perre Dblpefxce}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; Guido Groeseneken {Guido Groeseneken Dblpbixbbac}
+Analysis of Random Dopant Fluctuations and Oxide Thickness on a 16nm L1 Cache Design | Cagri Eryilmaz {Cagri Eryilmaz Dblpbfaxiece}; Azam Seyedi {Azam Seyedi Dblpjhxjfeh}; Osman S. Unsal {Osman S. Unsal Dblphjxbiaj}; Adrián Cristal {Adrián Cristal Dblpebxbbci}
+@session Application Specific Solutions | 
+FPGA Defect Tolerance based on Equivalent Configurations Generation | Parthasarathy M. B. Rao {Parthasarathy M. B. Rao Dblpbdgxdieg}; Abdulazim Amouri {Abdulazim Amouri Dblpabxibcc}; Mehdi Baradaran Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}
+A Complex Control System for Testing Fault-Tolerance Methodologies | Jakub Podivinsky {Jakub Podivinsky Dblpbfcxijje}; Marcela Simkova {Marcela Simkova Dblpbbjxgidg}; Zdenek Kotásek {Zdenek Kotásek Dblpfexejgi}
+@session Posters | 
+@poster BADR: Boosting Reliability Through Dynamic Redundancy | Ihsen Alouani {Ihsen Alouani Dblpbcdxcdjd}; Smaïl Niar {Smaïl Niar Dblpgjxbifi}; Mazen A. R. Saghir {Mazen A. R. Saghir Dblpahxgiic}; Fadi J. Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}
+@poster Automatic Detection and Correction of Defective Pixels for Medical and Space Imagers | Eliahu Cohen {Eliahu Cohen Dblpbfhxjjae}; Moriel Shnitser; Tsvika Avraham; Ofer Hadar {Ofer Hadar Dblpibxbaie}; Yocheved Dotan {Yocheved Dotan Dblpccxdhfh}
+@poster Implementing Double Error Correction Orthogonal Latin Squares Codes in Xilinx FPGAs | Mustafa Demirci {Mustafa Demirci Dblpbixeeag}; Pedro Reviriego {Pedro Reviriego Dblpgaxcfhj}; Juan Antonio Maestro {Juan Antonio Maestro Dblphhxbge}
+@poster On Reliability Enhancement Using Adaptive Core Voltage Scaling and Variations on TSMC 28nm LP process FPGAs | Petr Pfeifer {Petr Pfeifer Dblpbaxfeea}; Zdenek Plíva {Zdenek Plíva Dblpbdxfjdf}
+@poster Power and Performance Optimization in Long-term Operation | André Romão {André Romão Dblpbfhxjaia}; Jorge Semião {Jorge Semião Dblpecxeibj}; Carlos Leong {Carlos Leong Dblpijxcghf}; Marcelino B. Santos {Marcelino B. Santos Dblphaxcdfj}; Isabel C. Teixeira {Isabel C. Teixeira Dblpidxcidf}; João Paulo Teixeira {João Paulo Teixeira Dblpbhxgjea}
+@session Resiliency, Self-Test and Self-Diagnosis | 
+@invited DEEP-ER: Scalable resiliency in Exascale Computing | Michael Kauschke {Michael Kauschke Dblphbxiiie}
+Improving the Reliability of Skewed Caches through ECC based Hashes | Sercan Yegin; Burak Karsli {Burak Karsli Dblpbcjxhgif}; Oguz Ergin {Oguz Ergin Dblpeixdij}; Marco Ottavi {Marco Ottavi Dblpiexfgfh}; Salvatore Pontarelli {Salvatore Pontarelli Dblphcxfgbd}; Pedro Reviriego {Pedro Reviriego Dblpgaxcfhj}
+A new Diagnostic method for VLIW Processors | Davide Sabena {Davide Sabena Dblpdgxbbbfh}; Luca Sterpone {Luca Sterpone Dblpggxdfai}; Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}
+Aging Monitoring Methodology for Built-In Self-Test Applications | João Coelho {João Coelho Dblpcfxbbacc}; Jorge Semião {Jorge Semião Dblpecxeibj}; Carlos Leong {Carlos Leong Dblpijxcghf}; Marcelino B. Santos {Marcelino B. Santos Dblphaxcdfj}; Isabel C. Teixeira {Isabel C. Teixeira Dblpidxcidf}; João Paulo Teixeira {João Paulo Teixeira Dblpbhxgjea}
+@session Panel | Matteo Sonza Reorda {Matteo Sonza Reorda Dblprxmatteosonzareorda}
+@panel Panel Session | Mehdi Baradaran Tahoori {Mehdi Baradaran Tahoori Dblpffxdfij}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Adrian Evans {Adrian Evans Dblpbfxeibh}; Viacheslav Izosimov {Viacheslav Izosimov Dblpfjxeidh}; Said Hamdioui {Said Hamdioui Dblphfxejea} [moderator]

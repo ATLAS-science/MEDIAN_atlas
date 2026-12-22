@@ -1,0 +1,6 @@
+# One row per edition of MEDIAN. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2012	1	ets	June 1, 2012	Annecy, France	
+2	2013	2	ets	May 30-31, 2013	Avignon, France	
+3	2014	3	date	March 28, 2014	Dresden, Germany	https://past.date-conference.com/date14/conference/workshop-w6
+4	2015	4	date	March 13, 2015	Grenoble, France	https://past.date-conference.com/date15/conference/workshop-w06

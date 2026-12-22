@@ -1,0 +1,53 @@
+edition,year,kind,title,people,session,track,programme
+3,2014,keynote,"Designing Efficient and Reliable Multicore Processors for Networking, Servers, and Beyond",Shubu Mukherjee,,,median2014.txt
+3,2014,session,New Challenges at the System Level,,,,median2014.txt
+3,2014,paper,Multi-Core Emulation for Dependable and Adaptive Systems Prototyping,Cristiana Bolchini; Matteo Carminati,New Challenges at the System Level,,median2014.txt
+3,2014,paper,Fault-tolerant Routing Approach for 3D Stacked Meshes,Masoumeh Ebrahimi; Masoud Daneshtalab; Juha Plosila,New Challenges at the System Level,,median2014.txt
+3,2014,session,Reliability Threads in New Technologies,,,,median2014.txt
+3,2014,invited,Steep Slope Devices: Opportunities and Challenges for Processor Design,Vijaykrishnan Narayanan,Reliability Threads in New Technologies,,median2014.txt
+3,2014,paper,BTI reliability from Planar to FinFET nodes: Will the next node be more or less reliable?,Halil Kukner; Pieter Weckx; Praveen Raghavan; Ben Kaczer; Doyoung Jang; Francky Catthoor; Liesbet Van der Perre; Rudy Lauwereins; Guido Groeseneken,Reliability Threads in New Technologies,,median2014.txt
+3,2014,paper,Analysis of Random Dopant Fluctuations and Oxide Thickness on a 16nm L1 Cache Design,Cagri Eryilmaz; Azam Seyedi; Osman S. Unsal; Adrián Cristal,Reliability Threads in New Technologies,,median2014.txt
+3,2014,session,Application Specific Solutions,,,,median2014.txt
+3,2014,paper,FPGA Defect Tolerance based on Equivalent Configurations Generation,Parthasarathy M. B. Rao; Abdulazim Amouri; Mehdi Baradaran Tahoori,Application Specific Solutions,,median2014.txt
+3,2014,paper,A Complex Control System for Testing Fault-Tolerance Methodologies,Jakub Podivinsky; Marcela Simkova; Zdenek Kotásek,Application Specific Solutions,,median2014.txt
+3,2014,session,Posters,,,,median2014.txt
+3,2014,poster,BADR: Boosting Reliability Through Dynamic Redundancy,Ihsen Alouani; Smaïl Niar; Mazen A. R. Saghir; Fadi J. Kurdahi,Posters,,median2014.txt
+3,2014,poster,Automatic Detection and Correction of Defective Pixels for Medical and Space Imagers,Eliahu Cohen; Moriel Shnitser; Tsvika Avraham; Ofer Hadar; Yocheved Dotan,Posters,,median2014.txt
+3,2014,poster,Implementing Double Error Correction Orthogonal Latin Squares Codes in Xilinx FPGAs,Mustafa Demirci; Pedro Reviriego; Juan Antonio Maestro,Posters,,median2014.txt
+3,2014,poster,On Reliability Enhancement Using Adaptive Core Voltage Scaling and Variations on TSMC 28nm LP process FPGAs,Petr Pfeifer; Zdenek Plíva,Posters,,median2014.txt
+3,2014,poster,Power and Performance Optimization in Long-term Operation,André Romão; Jorge Semião; Carlos Leong; Marcelino B. Santos; Isabel C. Teixeira; João Paulo Teixeira,Posters,,median2014.txt
+3,2014,session,"Resiliency, Self-Test and Self-Diagnosis",,,,median2014.txt
+3,2014,invited,DEEP-ER: Scalable resiliency in Exascale Computing,Michael Kauschke,"Resiliency, Self-Test and Self-Diagnosis",,median2014.txt
+3,2014,paper,Improving the Reliability of Skewed Caches through ECC based Hashes,Sercan Yegin; Burak Karsli; Oguz Ergin; Marco Ottavi; Salvatore Pontarelli; Pedro Reviriego,"Resiliency, Self-Test and Self-Diagnosis",,median2014.txt
+3,2014,paper,A new Diagnostic method for VLIW Processors,Davide Sabena; Luca Sterpone; Matteo Sonza Reorda,"Resiliency, Self-Test and Self-Diagnosis",,median2014.txt
+3,2014,paper,Aging Monitoring Methodology for Built-In Self-Test Applications,João Coelho; Jorge Semião; Carlos Leong; Marcelino B. Santos; Isabel C. Teixeira; João Paulo Teixeira,"Resiliency, Self-Test and Self-Diagnosis",,median2014.txt
+3,2014,session,Panel,Matteo Sonza Reorda,,,median2014.txt
+3,2014,panel,Panel Session,Mehdi Baradaran Tahoori; Oliver Bringmann; Adrian Evans; Viacheslav Izosimov; Said Hamdioui (moderator),Panel,,median2014.txt
+4,2015,session,Keynote,Elena Gramatová,,,median2015.txt
+4,2015,keynote,Reliability Challenges for Cyber-Physical Systems,Zebo Peng,Keynote,,median2015.txt
+4,2015,session,Paper session I,Elena Gramatová,,,median2015.txt
+4,2015,paper,BTI Analysis for High Performance and Low power SRAM Sense Amplifier Designs,Innocent Agbo; Mottaqiallah Taouil; Said Hamdioui; Halil Kukner; Pieter Weckx; Praveen Raghavan; Francky Catthoor,Paper session I,,median2015.txt
+4,2015,paper,Power-Aware Online Detection of Hardware Defects for Manycore Systems with DVFS Support,Mohammad Hashem Haghbayan; Amir-Mohammad Rahmani; Mohammad Fattah; Pasi Liljeberg; Juha Plosila; Hannu Tenhunen,Paper session I,,median2015.txt
+4,2015,session,Poster session,,,,median2015.txt
+4,2015,poster,A new adaptive system for software-based test generation of processors,Ján Hudec; Elena Gramatová,Poster session,,median2015.txt
+4,2015,poster,Radiation Impact on Mechanical Application Driven by FPGA-based Controller,Jakub Podivinsky; Marcela Simkova; Zdenek Kotásek,Poster session,,median2015.txt
+4,2015,poster,A Fault Resilient Routing Algorithm for Heterogeneous 3D NoCs,Masoumeh Ebrahimi; Ronak Salamat; Nader Bagherzadeh; Masoud Daneshtalab,Poster session,,median2015.txt
+4,2015,poster,Mixed Criticality Metric for Safety-Critical Cyber-Physical Systems on Multi-Core Architectures,Viacheslav Izosimov; Erik Levholt,Poster session,,median2015.txt
+4,2015,poster,Secured Connectivity of Distributed Agents in Presence of Many NoC Fault,Mohammad Fattah; Pasi Liljeberg; Juha Plosila,Poster session,,median2015.txt
+4,2015,poster,On Aging of Latches' Robustness,Martin Omaña; Luz Antuanet Adanaque Infante; Cecilia Metra; Daniele Rossi,Poster session,,median2015.txt
+4,2015,poster,Influence of Reconfiguration Techniques for Dynamically Scheduled Superscalar Processors on Power Consumption,Tobias Koal; Robert Karas; Heinrich Theodor Vierhaus; Mario Schölzel,Poster session,,median2015.txt
+4,2015,poster,Extended Checkers for Control Part of Routers in Network-on-Chips,Ranganathan Hariharan; Behrad Niazmand; Thomas Hollstein; Jaan Raik; Gert Jervan,Poster session,,median2015.txt
+4,2015,poster,Simulation framework for optimizing SRAM power consumption under reliability constraint,Florian Cacho; Erwan Piriou; Olivier Héron; Vincent Huard,Poster session,,median2015.txt
+4,2015,session,Paper session II,Olivier Héron,,,median2015.txt
+4,2015,paper,Evaluation of Failures Masking Across the Software Stack,Thiago Santini; Paolo Rech; Anderson Luiz Sartor; Ulisses Brisolara Corrêa; Luigi Carro; Flávio Rech Wagner,Paper session II,,median2015.txt
+4,2015,paper,A novel Formal Verification Framework for future MPSoC Architectures,Christian Schöler; René Krenz-Baath; Roman Obermaisser,Paper session II,,median2015.txt
+4,2015,session,Invited talk,Maksim Jenihhin,,,median2015.txt
+4,2015,invited,Technology Scaling and Reliability Challenges in the Multicore Era,Vincent Huard,Invited talk,,median2015.txt
+4,2015,session,Paper session III,Maksim Jenihhin,,,median2015.txt
+4,2015,paper,Efficient online testing of an array of reconfigurable RISC Processors,Samuel Pagliarini; Salvatore Pontarelli; Jimson Mathew; Dhiraj K. Pradhan; Ioannis Sourdis; Danish Anis Khan; Alirad Malek; Stavros Tzilis; Georgios Smaragdos; Christos Strydis,Paper session III,,median2015.txt
+4,2015,paper,Measuring and Identifying Aging-Critical Paths in FPGAs,Petr Pfeifer; Jaan Raik; Maksim Jenihhin; Raimund Ubar; Zdenek Plíva,Paper session III,,median2015.txt
+4,2015,paper,Dynamic Voltage Scaling with Fault-Tolerance for Lifetime Operation,Jorge Semião; Carlos Leong; Ruben Cabral; Marcelino B. Santos; Isabel C. Teixeira; João Paulo Teixeira,Paper session III,,median2015.txt
+4,2015,session,Paper session IV,Lorena Anghel,,,median2015.txt
+4,2015,paper,Software-Based Self-Repair for Heterogenous Multi-Core Systems,Sebastian Müller; Heinrich Theodor Vierhaus; Mario Schölzel,Paper session IV,,median2015.txt
+4,2015,paper,Universal Pseudo-random Generation of Assembler Codes for Processors,Ondrej Cekan; Marcela Simkova; Zdenek Kotásek,Paper session IV,,median2015.txt
+4,2015,paper,Exploring check-pointing and rollback recovery under selective SBST in Chip Multi-Processors,Michael A. Skitsas; Chrysostomos Nicopoulos; Maria K. Michael,Paper session IV,,median2015.txt

@@ -1,0 +1,21 @@
+# Settings of the MEDIAN atlas. Read by tools/build_atlas.py.
+id: median
+short: "MEDIAN"
+name: "Workshop on Manufacturable and Dependable Multicore Architectures at Nanoscale"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/MEDIAN_atlas
+site: https://atlas-science.github.io/MEDIAN_atlas/
+intro: >-
+  Every circle is a person who gave a paper, a poster or a talk at the Workshop on Manufacturable and Dependable Multicore Architectures at Nanoscale (MEDIAN):
+  a workshop on processors with many cores that can be made without waste and do not break down, though their parts are only some atoms wide. The European network of the same name (COST Action IC1103) held it with the test symposium ETS in 2012 and 2013, and with DATE in 2014 and 2015.
+  It had its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the programme pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2012 and 2013.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  in the list “Show”.
