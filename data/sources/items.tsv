@@ -1,0 +1,54 @@
+# One row per programme item of MEDIAN. Read by tools/import_items.py. edition: the year (2015b = the second edition of 2015).
+edition	kind	title	people	source
+2014	keynote	Designing Efficient and Reliable Multicore Processors for Networking, Servers, and Beyond	Shubu Mukherjee#64/992	
+2014	session	New Challenges at the System Level		
+2014	paper	Multi-Core Emulation for Dependable and Adaptive Systems Prototyping	Cristiana Bolchini#b/CristianaBolchini;Matteo Carminati#115/7168	
+2014	paper	Fault-tolerant Routing Approach for 3D Stacked Meshes	Masoumeh Ebrahimi#74/7355;Masoud Daneshtalab#53/771;Juha Plosila#37/5831	
+2014	session	Reliability Threads in New Technologies		
+2014	invited	Steep Slope Devices: Opportunities and Challenges for Processor Design	Vijaykrishnan Narayanan#v/NarayananVijaykrishnan	
+2014	paper	BTI reliability from Planar to FinFET nodes: Will the next node be more or less reliable?	Halil Kukner#65/7356;Pieter Weckx#123/8204;Praveen Raghavan#61/4532;Ben Kaczer#39/159;Doyoung Jang#145/9234;Francky Catthoor#61/3302;Liesbet Van der Perre#45/24;Rudy Lauwereins#55/5766;Guido Groeseneken#18/1102	
+2014	paper	Analysis of Random Dopant Fluctuations and Oxide Thickness on a 16nm L1 Cache Design	Cagri Eryilmaz#150/8424;Azam Seyedi#97/9547;Osman S. Unsal#79/1809;Adrián Cristal#41/1128	
+2014	session	Application Specific Solutions		
+2014	paper	FPGA Defect Tolerance based on Equivalent Configurations Generation	Parthasarathy M. B. Rao#136/3846;Abdulazim Amouri#01/8122;Mehdi Baradaran Tahoori#55/3589	
+2014	paper	A Complex Control System for Testing Fault-Tolerance Methodologies	Jakub Podivinsky#152/8994;Marcela Simkova#119/6836;Zdenek Kotásek#54/4968	
+2014	session	Posters		
+2014	poster	BADR: Boosting Reliability Through Dynamic Redundancy	Ihsen Alouani#123/2393;Smaïl Niar#69/1858;Mazen A. R. Saghir#07/6882;Fadi J. Kurdahi#19/5115	
+2014	poster	Automatic Detection and Correction of Defective Pixels for Medical and Space Imagers	Eliahu Cohen#157/9904;Moriel Shnitser#;Tsvika Avraham#;Ofer Hadar#81/1084;Yocheved Dotan#22/3757	
+2014	poster	Implementing Double Error Correction Orthogonal Latin Squares Codes in Xilinx FPGAs	Mustafa Demirci#18/4406;Pedro Reviriego#60/2579;Juan Antonio Maestro#77/164	
+2014	poster	On Reliability Enhancement Using Adaptive Core Voltage Scaling and Variations on TSMC 28nm LP process FPGAs	Petr Pfeifer#10/5440;Zdenek Plíva#13/5935	
+2014	poster	Power and Performance Optimization in Long-term Operation	André Romão#157/9080;Jorge Semião#42/4819;Carlos Leong#89/2675;Marcelino B. Santos#70/2359;Isabel C. Teixeira#83/2835;João Paulo Teixeira#17/6940	
+2014	session	Resiliency, Self-Test and Self-Diagnosis		
+2014	invited	DEEP-ER: Scalable resiliency in Exascale Computing	Michael Kauschke#71/8884	
+2014	paper	Improving the Reliability of Skewed Caches through ECC based Hashes	Sercan Yegin#;Burak Karsli#129/7685;Oguz Ergin#48/389;Marco Ottavi#84/5657;Salvatore Pontarelli#72/5613;Pedro Reviriego#60/2579	
+2014	paper	A new Diagnostic method for VLIW Processors	Davide Sabena#36/11157;Luca Sterpone#66/3508;Matteo Sonza Reorda#r/MatteoSonzaReorda	
+2014	paper	Aging Monitoring Methodology for Built-In Self-Test Applications	João Coelho#25/11022;Jorge Semião#42/4819;Carlos Leong#89/2675;Marcelino B. Santos#70/2359;Isabel C. Teixeira#83/2835;João Paulo Teixeira#17/6940	
+2014	session	Panel	Matteo Sonza Reorda#r/MatteoSonzaReorda	
+2014	panel	Panel Session	Mehdi Baradaran Tahoori#55/3589;Oliver Bringmann#06/6843;Adrian Evans#15/4817;Viacheslav Izosimov#59/4837;Said Hamdioui [moderator]#75/4940	
+2015	session	Keynote	Elena Gramatová#31/3211	https://past.date-conference.com/date15/conference/workshop-w06
+2015	keynote	Reliability Challenges for Cyber-Physical Systems	Zebo Peng#p/ZeboPeng	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Paper session I	Elena Gramatová#31/3211	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	BTI Analysis for High Performance and Low power SRAM Sense Amplifier Designs	Innocent Agbo#141/5069;Mottaqiallah Taouil#73/9056;Said Hamdioui#75/4940;Halil Kukner#65/7356;Pieter Weckx#123/8204;Praveen Raghavan#61/4532;Francky Catthoor#61/3302	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Power-Aware Online Detection of Hardware Defects for Manycore Systems with DVFS Support	Mohammad Hashem Haghbayan#24/9056;Amir-Mohammad Rahmani#41/923;Mohammad Fattah#99/7645;Pasi Liljeberg#22/660;Juha Plosila#37/5831;Hannu Tenhunen#68/5555	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Poster session		https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	A new adaptive system for software-based test generation of processors	Ján Hudec#206/3821;Elena Gramatová#31/3211	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Radiation Impact on Mechanical Application Driven by FPGA-based Controller	Jakub Podivinsky#152/8994;Marcela Simkova#119/6836;Zdenek Kotásek#54/4968	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	A Fault Resilient Routing Algorithm for Heterogeneous 3D NoCs	Masoumeh Ebrahimi#74/7355;Ronak Salamat#12/10034;Nader Bagherzadeh#27/6919;Masoud Daneshtalab#53/771	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Mixed Criticality Metric for Safety-Critical Cyber-Physical Systems on Multi-Core Architectures	Viacheslav Izosimov#59/4837;Erik Levholt#	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Secured Connectivity of Distributed Agents in Presence of Many NoC Fault	Mohammad Fattah#99/7645;Pasi Liljeberg#22/660;Juha Plosila#37/5831	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	On Aging of Latches' Robustness	Martin Omaña#13/5000;Luz Antuanet Adanaque Infante#;Cecilia Metra#87/6317;Daniele Rossi#r/DanieleRossi	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Influence of Reconfiguration Techniques for Dynamically Scheduled Superscalar Processors on Power Consumption	Tobias Koal#59/7128;Robert Karas#;Heinrich Theodor Vierhaus#64/1275;Mario Schölzel#02/5304	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Extended Checkers for Control Part of Routers in Network-on-Chips	Ranganathan Hariharan#141/7973;Behrad Niazmand#144/4972;Thomas Hollstein#26/3217;Jaan Raik#55/6283;Gert Jervan#47/4134	https://past.date-conference.com/date15/conference/workshop-w06
+2015	poster	Simulation framework for optimizing SRAM power consumption under reliability constraint	Florian Cacho#40/11247;Erwan Piriou#02/5002;Olivier Héron#97/89;Vincent Huard#70/5627	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Paper session II	Olivier Héron#97/89	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Evaluation of Failures Masking Across the Software Stack	Thiago Santini#129/7670;Paolo Rech#64/5340;Anderson Luiz Sartor#160/4673;Ulisses Brisolara Corrêa#65/7445;Luigi Carro#25/5214;Flávio Rech Wagner#r/FlavioRechWagner	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	A novel Formal Verification Framework for future MPSoC Architectures	Christian Schöler#166/9231;René Krenz-Baath#38/3018;Roman Obermaisser#64/1102	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Invited talk	Maksim Jenihhin#38/6688	https://past.date-conference.com/date15/conference/workshop-w06
+2015	invited	Technology Scaling and Reliability Challenges in the Multicore Era	Vincent Huard#70/5627	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Paper session III	Maksim Jenihhin#38/6688	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Efficient online testing of an array of reconfigurable RISC Processors	Samuel Pagliarini#31/10069;Salvatore Pontarelli#72/5613;Jimson Mathew#93/1946;Dhiraj K. Pradhan#p/DhirajKPradhan;Ioannis Sourdis#18/150;Danish Anis Khan#155/5477;Alirad Malek#60/7567;Stavros Tzilis#70/9860;Georgios Smaragdos#131/7131;Christos Strydis#23/1111	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Measuring and Identifying Aging-Critical Paths in FPGAs	Petr Pfeifer#10/5440;Jaan Raik#55/6283;Maksim Jenihhin#38/6688;Raimund Ubar#33/530;Zdenek Plíva#13/5935	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Dynamic Voltage Scaling with Fault-Tolerance for Lifetime Operation	Jorge Semião#42/4819;Carlos Leong#89/2675;Ruben Cabral#123/8075;Marcelino B. Santos#70/2359;Isabel C. Teixeira#83/2835;João Paulo Teixeira#17/6940	https://past.date-conference.com/date15/conference/workshop-w06
+2015	session	Paper session IV	Lorena Anghel#12/10348	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Software-Based Self-Repair for Heterogenous Multi-Core Systems	Sebastian Müller#35/1768-5;Heinrich Theodor Vierhaus#64/1275;Mario Schölzel#02/5304	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Universal Pseudo-random Generation of Assembler Codes for Processors	Ondrej Cekan#152/9070;Marcela Simkova#119/6836;Zdenek Kotásek#54/4968	https://past.date-conference.com/date15/conference/workshop-w06
+2015	paper	Exploring check-pointing and rollback recovery under selective SBST in Chip Multi-Processors	Michael A. Skitsas#136/8548;Chrysostomos Nicopoulos#39/4722;Maria K. Michael#10/2633	https://past.date-conference.com/date15/conference/workshop-w06
